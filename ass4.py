@@ -1,7 +1,7 @@
 name = "Vijay"
-mark1 = 85
-mark2 = 78
-mark3 = 92
+mark1 = 90
+mark2 = 88
+mark3 = 95
 
 total = mark1 + mark2 + mark3
 average = total / 3
